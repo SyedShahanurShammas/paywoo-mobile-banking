@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- Tailwind and daisy ul -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body class="bg-[#F4F5F7] h-[100vh]">
+    <main class="flex items-center justify-center flex-col h-full">
+      <div
+        class="w-[300px] h-[130px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center"
+      >
+        <img src="./assets/Group.png" alt="" />
+      </div>
+      <form action="" class="bg-[#ffffff] w-[332px] p-8 rounded-xl">
+        <label for="" class="font-medium size-[16px]">Mobile Number</label>
+        <input
+          id="input_mbl_number"
+          type="text"
+          placeholder="Enter your Phone number"
+          class="input input-lg bg-[#F4F5F7] my-3 rounded-[221px]"
+        />
+
+        <label for="" class="font-medium text-[16px]">Pin Number</label>
+        <input
+          id="input_pin_number"
+          type="text"
+          placeholder="Enter 4 digit pin"
+          class="input input-lg bg-[#F4F5F7] mt-3 rounded-[221px]"
+        />
+        <br />
+        <button
+          id="login_btn"
+          class="btn py-4 rounded-[221px] bg-[#0874F2] text-[20px] font-semibold text-white w-full mt-4"
+        >
+          Login
+        </button>
+      </form>
+    </main>
+    <script src="./js/feature.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>
